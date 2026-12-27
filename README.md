@@ -1,3 +1,4 @@
+@'
 # Flutter Animations & Transitions Demo
 
 Aplikasi demo animasi dan transisi halaman di Flutter (`flutter_application_1`) untuk tugas kuliah di Universitas Teknologi Bandung.
